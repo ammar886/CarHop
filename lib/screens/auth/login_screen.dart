@@ -1,0 +1,47 @@
+import 'package:carhop_app/widgets/app_text_field.dart';
+import 'package:flutter/material.dart';
+
+class LoginScreen extends StatelessWidget {
+  const LoginScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Padding(
+        padding: const EdgeInsets.all(26.0),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text('CarHop'),
+            SizedBox(height: 32),
+            Text('Welcome Back'),
+            SizedBox(height: 16),
+            AppTextField(label: 'Email'),
+
+            SizedBox(height: 12),
+            AppTextField(label: 'Password', isObscure: true),
+
+            SizedBox(height: 32),
+            SizedBox(
+              height: 40,
+              width: double.infinity,
+              child: Text('Login', textAlign: TextAlign.center),
+            ),
+            SizedBox(height: 16),
+            TextButton(onPressed: null, child: Text('Forgot Password?')),
+            SizedBox(height: 8),
+            Divider(),
+            SizedBox(height: 16),
+            Text('Dont have an account?'),
+            SizedBox(height: 8),
+            SizedBox(
+              height: 40,
+              width: double.infinity,
+              child: Text('Register', textAlign: TextAlign.center),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
