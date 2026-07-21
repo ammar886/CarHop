@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # carhop_app
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# CarHop
+An on-demand car servicing app. Get car wash and detailing services on your door!
+>>>>>>> acc9dd662c2b4353be9fdb16b3c231a1f80f1c0c
