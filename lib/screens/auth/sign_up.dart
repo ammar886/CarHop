@@ -1,3 +1,7 @@
+import 'package:carhop_app/screens/auth/login_screen.dart';
+import 'package:carhop_app/widgets/app_text_field.dart';
+import 'package:carhop_app/widgets/car_hop_logo.dart';
+import 'package:carhop_app/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 
 class SignUp extends StatelessWidget {
@@ -12,41 +16,45 @@ class SignUp extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text('CarHop'),
+              CarHopLogo(),
               SizedBox(height: 32),
               Text('Register Account'),
               SizedBox(height: 16),
-              Align(alignment: Alignment.centerLeft, child: Text('First Name')),
-              TextField(),
-              Align(alignment: Alignment.centerLeft, child: Text('Last Name')),
-              TextField(),
-              Align(alignment: Alignment.centerLeft, child: Text('Email')),
-              TextField(),
-              SizedBox(height: 12),
-              Align(alignment: Alignment.centerLeft, child: Text('Password')),
-              TextField(obscureText: true),
-              Align(
-                alignment: Alignment.centerLeft,
-                child: Text('Confirm Password'),
-              ),
-              TextField(obscureText: true),
+              AppTextField(label: 'First Name'),
+              SizedBox(height: 32),
+              AppTextField(label: 'Last Name'),
+              SizedBox(height: 32),
+              AppTextField(label: 'Email'),
+              SizedBox(height: 32),
+              AppTextField(label: 'Password', isObscure: true),
+              SizedBox(height: 32),
+              AppTextField(label: 'Confirm Password', isObscure: true),
+              SizedBox(height: 8),
               SizedBox(height: 32),
               SizedBox(
                 height: 40,
                 width: double.infinity,
-                child: Text('Login', textAlign: TextAlign.center),
+                child: PrimaryButton(btnText: 'Sign Up', onPressed: () {}),
               ),
               SizedBox(height: 16),
-              TextButton(onPressed: null, child: Text('Forgot Password?')),
-              SizedBox(height: 8),
               Divider(),
               SizedBox(height: 16),
-              Text('Dont have an account?'),
+              Text('Already have an account?'),
               SizedBox(height: 8),
               SizedBox(
                 height: 40,
                 width: double.infinity,
-                child: Text('Register', textAlign: TextAlign.center),
+                child: TextButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const LoginScreen(),
+                      ),
+                    );
+                  },
+                  child: Text('Login'),
+                ),
               ),
             ],
           ),

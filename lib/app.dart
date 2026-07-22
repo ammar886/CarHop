@@ -1,3 +1,4 @@
+import 'package:carhop_app/screens/auth/forgot_password.dart';
 import 'package:carhop_app/screens/auth/login_screen.dart';
 import 'package:carhop_app/screens/auth/sign_up.dart';
 import 'package:carhop_app/screens/splash/splash_screen.dart';
@@ -11,7 +12,7 @@ class CarHopApp extends StatelessWidget {
     return MaterialApp(
       title: 'CarHop',
       debugShowCheckedModeBanner: false,
-      home: const SignUp(),
+      home: const LoginScreen(),
     );
   }
 }

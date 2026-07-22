@@ -2,15 +2,18 @@ import 'package:flutter/material.dart';
 
 class PrimaryButton extends StatelessWidget {
   final String btnText;
-  final Action onTapAction;
+  final VoidCallback onPressed;
   const PrimaryButton({
     super.key,
     required this.btnText,
-    required this.onTapAction,
+    required this.onPressed,
   });
 
   @override
   Widget build(BuildContext context) {
-    return const ElevatedButton(onPressed: null, child: Text(btnText));
+    return SizedBox(
+      width: double.infinity,
+      child: ElevatedButton(onPressed: onPressed, child: Text(btnText)),
+    );
   }
 }
